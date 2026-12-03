@@ -1,0 +1,2 @@
+# juju
+for daily life
